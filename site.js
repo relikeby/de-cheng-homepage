@@ -71,12 +71,15 @@ function authorNames(paper) {
   const line = element('p', 'authors');
   paper.authors.forEach((author, index) => {
     if (index) line.append(', ');
-    line.append(author === 'De Cheng' ? element('strong', '', author) : author);
+    line.append(author === 'De Cheng' ? element('strong', 'featured-author', author) : author);
     const role = paper.roles?.[author];
     if (role) {
-      const mark = element('sup', 'author-role', role === 'Corresponding Author' ? '∗' : '†');
-      mark.title = role;
-      mark.setAttribute('aria-label', role);
+      const corresponding = role === 'Corresponding Author';
+      const label = corresponding ? 'Corresponding author' : 'Co-first author';
+      const mark = element('sup', corresponding ? 'author-role author-role-email' : 'author-role', corresponding ? '✉︎' : '†');
+      mark.title = label;
+      mark.setAttribute('role', 'img');
+      mark.setAttribute('aria-label', label);
       line.append(mark);
     }
   });

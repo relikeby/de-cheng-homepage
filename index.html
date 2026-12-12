@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Academic homepage of De Cheng, Professor at Xidian University. Research in computer vision, machine learning and continual learning.">
+  <meta name="theme-color" content="#f7f9f8">
+  <meta name="robots" content="noindex, nofollow">
+  <title>De Cheng | Professor, Xidian University</title>
+  <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <script src="publications.js" defer></script>
+  <script src="site.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="wordmark" href="#me" aria-label="De Cheng, home"><span aria-hidden="true">DC</span>De Cheng</a>
+      <nav aria-label="Main navigation">
+        <a href="#me">About</a><a href="#research">Research</a><a href="#selected">Selected work</a><a href="#publications">Publications</a><a href="#activities" aria-label="Teaching and service">Teaching<span class="nav-long"> &amp; service</span></a>
+      </nav>
+      <a class="language" href="https://web.xidian.edu.cn/dcheng/index.html" lang="zh-CN">中文主页</a>
+    </div>
+  </header>
+
+  <main class="wrap" id="main">
+    <section class="hero" id="me" aria-labelledby="name">
+      <div class="hero-heading">
+        <p class="eyebrow">Xidian University</p>
+        <h1 id="name">De Cheng <span lang="zh-CN">程德</span></h1>
+        <p class="role">Professor and Ph.D. Supervisor · School of Telecommunications Engineering</p>
+      </div>
+      <div class="intro">
+        <figure class="portrait">
+          <img src="assets/de-cheng.jpg" width="565" height="850" alt="Portrait of De Cheng" fetchpriority="high">
+        </figure>
+        <div class="bio">
+          <p class="lead">I research computer vision and machine learning, with a focus on how visual models adapt to new tasks and environments.</p>
+          <p>I am a professor at <a href="https://en.xidian.edu.cn/">Xidian University</a>, a member of the State Key Laboratory of Integrated Services Networks (ISN), and an IEEE Senior Member.</p>
+          <p>I received my B.Eng. and Ph.D. from Xi’an Jiaotong University in 2011 and 2017. During my doctorate, I was a visiting Ph.D. student at Carnegie Mellon University (2015–2017). Before joining Xidian in 2021, I worked as a principal engineer at Huawei, developing visual information systems.</p>
+          <div class="profile-links" aria-label="Contact and profiles">
+            <a href="mailto:dcheng@xidian.edu.cn">Email</a>
+            <a href="https://scholar.google.com/citations?user=180lASkAAAAJ&amp;hl=en">Google Scholar</a>
+            <a href="https://dblp.org/pid/154/1991.html">DBLP</a>
+            <a href="https://web.xidian.edu.cn/dcheng/index.html">University profile</a>
+          </div>
+        </div>
+      </div>
+      <aside class="news" aria-labelledby="news-heading">
+        <h2 id="news-heading">Latest</h2>
+        <ul>
+          <li><time datetime="2026-11">Nov 2026</time><p>The <a href="https://arxiv.org/abs/2611.04931">M2LE paper</a> for NeurIPS 2026 is available on arXiv, with <a href="https://github.com/bbdeeer/M2LE_NeurIPS2026">code</a>.</p></li>
+          <li><time datetime="2026-10">Oct 2026</time><p>Received the Outstanding Teacher Award from Xidian University.</p></li>
+          <li><time datetime="2026-07">Jul 2026</time><p>Two ICML 2026 papers study <a href="https://arxiv.org/abs/2603.00191">continual LoRA adaptation</a> and <a href="https://proceedings.mlr.press/v306/zeng26c.html">knowledge distillation for incremental detection</a>.</p></li>
+          <li><time datetime="2026-01">Jan 2026</time><p>Started an NSFC project on efficient long-horizon visual continual learning in dynamic environments.</p></li>
+        </ul>
+      </aside>
+    </section>
+
+    <section class="section" id="research" aria-labelledby="research-title">
+      <p class="eyebrow">Research interests</p>
+      <h2 id="research-title">Research</h2>
+      <p class="section-note">We study visual models that can learn over time, generalize beyond their training environments, and combine signals from multiple modalities.</p>
+      <dl class="research-list">
+        <div><dt>Continual learning</dt><dd>Preserving prior knowledge while learning new tasks, including parameter-efficient adaptation and incremental object detection.</dd></div>
+        <div><dt>Robust visual perception</dt><dd>Generalization to new domains, learning with limited or noisy labels, and visible–infrared re-identification and person search.</dd></div>
+        <div><dt>Multimodal &amp; embodied AI</dt><dd>Efficient adaptation of vision–language models, video and action understanding, and multimodal perception for embodied agents.</dd></div>
+      </dl>
+      <details class="projects">
+        <summary>Selected funded projects</summary>
+        <ul>
+          <li><strong>2026–2029</strong> · Efficient long-horizon visual continual learning in complex, dynamic environments · NSFC General Program (PI)</li>
+          <li><strong>2026–2028</strong> · Dynamic self-evolution of visual perception models and efficient algorithms · Shaanxi Natural Science Basic Research Program, Youth B (PI)</li>
+          <li><strong>2022–2025</strong> · Unsupervised continual representation learning for cross-modal person re-identification · NSFC General Program (PI)</li>
+        </ul>
+      </details>
+    </section>
+
+    <section class="section" id="selected" aria-labelledby="selected-title">
+      <p class="eyebrow">Research highlights</p>
+      <h2 id="selected-title">Selected work</h2>
+      <div class="works">
+        <article class="work">
+          <figure class="work-figure">
+            <a class="figure-preview" href="assets/loda-figure-2.png" target="_blank" rel="noopener" aria-label="Open the full-size LoDA figure in a new tab"><img class="work-art" src="assets/loda-figure-2.png" width="1962" height="882" loading="lazy" alt="LoDA framework: subspace decomposition, dual-branch LoRA training, and recalibration before integration."></a>
+            <figcaption><a href="https://arxiv.org/pdf/2603.00191#page=3">Figure 2 · ICML paper</a></figcaption>
+          </figure>
+          <div><p class="paper-meta">Continual learning <span>·</span> ICML 2026</p><h3><a href="https://arxiv.org/abs/2603.00191">Task-Driven Subspace Decomposition for Knowledge Sharing and Isolation in LoRA-based Continual Learning</a></h3><p class="authors">Lingfeng He, <strong>De Cheng</strong>, Huaijie Wang, Xi Yang, Nannan Wang, Xinbo Gao</p><p>LoDA separates shared and task-specific update directions so low-rank adapters can reuse prior knowledge while reducing interference across tasks.</p><p class="paper-links"><a href="https://arxiv.org/abs/2603.00191">Paper</a><a href="https://github.com/HHHLF/LoDA_ICML2026">Code</a></p></div>
+        </article>
+        <article class="work">
+          <figure class="work-figure">
+            <a class="figure-preview" href="assets/fachd-figure-1.png" target="_blank" rel="noopener" aria-label="Open the full-size FaCHD-RPSC figure in a new tab"><img class="work-art" src="assets/fachd-figure-1.png" width="2010" height="678" loading="lazy" alt="FaCHD-RPSC framework: decoupled cross-head distillation and region prototype semantic correction for incremental object detection."></a>
+            <figcaption><a href="https://openaccess.thecvf.com/content/CVPR2026/papers/Yin_Incremental_Object_Detection_via_Future-Aware_Decoupled_Cross-Head_Distillation_CVPR_2026_paper.pdf#page=4">Figure 1 · CVPR paper</a></figcaption>
+          </figure>
+          <div><p class="paper-meta">Object detection <span>·</span> CVPR 2026</p><h3><a href="https://openaccess.thecvf.com/content/CVPR2026/papers/Yin_Incremental_Object_Detection_via_Future-Aware_Decoupled_Cross-Head_Distillation_CVPR_2026_paper.pdf">Incremental Object Detection via Future-Aware Decoupled Cross-Head Distillation</a></h3><p class="authors">Chenfeng Yin, <strong>De Cheng</strong>, Wenlong Luo, Mingyue Zeng, Shizhou Zhang, Nannan Wang, Xinbo Gao</p><p>FaCHD separates detection-head supervision from backbone distillation to reduce interference when the detector learns new classes.</p><p class="paper-links"><a href="https://openaccess.thecvf.com/content/CVPR2026/papers/Yin_Incremental_Object_Detection_via_Future-Aware_Decoupled_Cross-Head_Distillation_CVPR_2026_paper.pdf">Paper</a></p></div>
+        </article>
+        <article class="work">
+          <figure class="work-figure">
+            <a class="figure-preview" href="assets/salcr-figure-2.png" target="_blank" rel="noopener" aria-label="Open the full-size SALCR figure in a new tab"><img class="work-art" src="assets/salcr-figure-2.png" width="1998" height="1116" loading="lazy" alt="SALCR framework: dual label association, fine-grained semantic alignment, global-part refinement, and cross-modality feature propagation."></a>
+            <figcaption><a href="https://arxiv.org/pdf/2504.19244#page=6">Figure 2 · Author manuscript</a></figcaption>
+          </figure>
+          <div><p class="paper-meta">Cross-modal perception <span>·</span> IJCV 2025</p><h3><a href="https://link.springer.com/article/10.1007/s11263-025-02461-z">Semantic-Aligned Learning with Collaborative Refinement for Unsupervised VI-ReID</a></h3><p class="authors"><strong>De Cheng</strong>, Lingfeng He, Nannan Wang, Dingwen Zhang, Xinbo Gao</p><p>SALCR aligns global and part-level cues across visible and infrared images, then refines noisy pseudo-labels through collaboration between the two levels.</p><p class="paper-links"><a href="https://link.springer.com/article/10.1007/s11263-025-02461-z">Journal</a><a href="https://arxiv.org/abs/2504.19244">Preprint</a><a href="https://github.com/FranklinLingfeng/code-for-SALCR">Code</a></p></div>
+        </article>
+        <article class="work">
+          <figure class="work-figure">
+            <a class="figure-preview" href="assets/padg-figure-2.png" target="_blank" rel="noopener" aria-label="Open the full-size PADG figure in a new tab"><img class="work-art" src="assets/padg-figure-2.png" width="2085" height="1131" loading="lazy" alt="PADG framework: cross-modal prompt disentanglement, representation alignment, and domain-specific prototype learning."></a>
+            <figcaption><a href="https://arxiv.org/pdf/2507.02288#page=4">Figure 2 · Author manuscript</a></figcaption>
+          </figure>
+          <div><p class="paper-meta">Domain generalization <span>·</span> IEEE TPAMI 2026</p><h3><a href="https://doi.org/10.1109/TPAMI.2026.3661049">Prompt Disentanglement via Language Guidance and Representation Alignment for Domain Generalization</a></h3><p class="authors"><strong>De Cheng</strong>, Zhipeng Xu, Xinyang Jiang, Dongsheng Li, Nannan Wang, Xinbo Gao</p><p>Language guidance separates shared and domain-specific prompt information to help visual models generalize to unseen domains.</p><p class="paper-links"><a href="https://doi.org/10.1109/TPAMI.2026.3661049">Journal</a><a href="https://arxiv.org/abs/2507.02288">Preprint</a></p></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="publications" aria-labelledby="publications-title">
+      <p class="eyebrow">Bibliography</p>
+      <h2 id="publications-title">Publications</h2>
+      <p class="section-note">Selected journal articles and conference papers. For a broader record, see <a href="https://scholar.google.com/citations?user=180lASkAAAAJ&amp;hl=en">Google Scholar</a> or <a href="https://dblp.org/pid/154/1991.html">DBLP</a>.</p>
+      <form class="pub-controls" id="pub-controls" role="search" hidden>
+        <div><label for="pub-search">Search publications</label><input id="pub-search" type="search" placeholder="Title, author, or venue" autocomplete="off"></div>
+        <div><label for="pub-year">Year</label><select id="pub-year"><option value="">All years</option></select></div>
+        <div><label for="pub-type">Type</label><select id="pub-type"><option value="">All types</option><option value="journal">Journals</option><option value="conference">Conferences</option></select></div>
+        <button type="reset" class="reset">Clear</button>
+      </form>
+      <p id="pub-count" class="pub-count" role="status" aria-live="polite"></p>
+      <div id="pub-list"></div>
+      <noscript><p>Enable JavaScript to browse the on-page list, or use the publication profiles above.</p></noscript>
+    </section>
+
+    <section class="section" id="activities" aria-labelledby="activities-title">
+      <p class="eyebrow">Academic activities</p>
+      <h2 id="activities-title">Teaching &amp; service</h2>
+      <div class="split">
+        <div><h3>Teaching</h3><ul class="clean-list"><li>Image Synthesis and Recognition <span>Graduate</span></li><li>Computer Vision: Face Image Synthesis and Recognition <span>Undergraduate</span></li><li>Introduction to Artificial Intelligence <span>Undergraduate</span></li><li>Statistical Machine Learning: Algorithms and Applications <span>Undergraduate</span></li></ul></div>
+        <div><h3>Professional service</h3><ul class="clean-list"><li>Associate Editor, <em>The Visual Computer</em></li><li>Senior Program Committee, AAAI 2026</li><li>Program committee service for IJCAI, ICML, and NeurIPS</li><li>Reviewer for journals and venues including CVPR, ICCV, and ECCV</li></ul></div>
+      </div>
+      <details class="projects"><summary>Selected honors</summary><ul><li><strong>2026</strong> · Outstanding Teacher Award, Xidian University</li><li><strong>2026</strong> · Outstanding Master’s Thesis Advisor, Xidian University</li><li><strong>2026</strong> · First Prize, Hangzhou International Embodied Robot Scenario Application Competition</li><li><strong>2025</strong> · Best Performance Award, PRCV Technical Challenge</li><li><strong>2023</strong> · Best Paper Award, ACM MM Workshop on HCMA</li></ul></details>
+    </section>
+
+    <section class="section contact" id="contact" aria-labelledby="contact-title">
+      <div><p class="eyebrow">Prospective students</p><h2 id="contact-title">Work with us</h2><p>For questions about graduate research or undergraduate research opportunities, please email your CV and a brief description of your research interests. For current openings and application information, refer to the <a href="https://web.xidian.edu.cn/dcheng/index.html">official university profile</a>.</p></div>
+      <address><strong>De Cheng</strong><br>School of Telecommunications Engineering<br>Xidian University · Xi’an, China<br><a href="mailto:dcheng@xidian.edu.cn">dcheng@xidian.edu.cn</a></address>
+    </section>
+  </main>
+  <footer class="wrap footer"><span>De Cheng · Xidian University</span><a href="#me">Back to top</a></footer>
+</body>
+</html>

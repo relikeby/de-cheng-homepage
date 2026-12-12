@@ -39,8 +39,8 @@ const ccfA = new Set(['IEEE TPAMI', 'IJCV', 'IEEE TIP', 'IEEE TIFS', 'CVPR', 'IC
 const highlights = [
   { id: 2, summary: 'Separates shared and domain-specific prompt information using language guidance to improve generalization to unseen domains.', figure: ['padg-figure-2.png', 2085, 1131, 'PADG framework', 'https://arxiv.org/pdf/2507.02288#page=4', 'Figure 2 · Author manuscript'] },
   { id: 3, figure: ['iifr-framework.png', 2400, 1739, 'IIFR overview of identity and interference factor isolation', 'https://github.com/yblTech/IIFR-CCReID#framework-overview', 'Framework · Authors’ repository'] },
-  { id: 4 },
-  { id: 5 },
+  { id: 4, figure: ['cuo-framework.png', 1752, 604, 'CUO framework for cumulative unified optimization of LoRA and the classifier', 'https://doi.org/10.1109/TPAMI.2026.3724818', 'Framework · IEEE TPAMI paper'] },
+  { id: 5, figure: ['vpt-nsp2pp-framework.png', 1666, 504, 'VPT-NSP2++ framework for visual prompt tuning with orthogonal gradient projection', 'https://doi.org/10.1109/TPAMI.2025.3642298', 'Framework · IEEE TPAMI paper'] },
   { id: 6, summary: 'Aligns global and part-level cues across visible and infrared images and refines noisy pseudo-labels.', figure: ['salcr-figure-2.png', 1998, 1116, 'SALCR framework', 'https://arxiv.org/pdf/2504.19244#page=6', 'Figure 2 · Author manuscript'], code: 'https://github.com/FranklinLingfeng/code-for-SALCR' },
   { id: 8, figure: ['h2h-figure-2.png', 1660, 642, 'Framework for modality-unified label transfer and modality-invariant representation learning', 'https://arxiv.org/pdf/2402.00672#page=5', 'Figure 2 · Author manuscript'] },
   { id: 17, summary: 'Separates shared and task-specific LoRA updates to reuse prior knowledge and reduce interference.', figure: ['loda-figure-2.png', 1962, 882, 'LoDA framework', 'https://arxiv.org/pdf/2603.00191#page=3', 'Figure 2 · ICML paper'], code: 'https://github.com/HHHLF/LoDA_ICML2026' },
